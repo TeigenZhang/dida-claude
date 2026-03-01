@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "weixin-reader": {
+      "command": "npx",
+      "args": ["-y", "weixin-reader-mcp"]
+    }
+  }
+}

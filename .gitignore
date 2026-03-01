@@ -1,0 +1,17 @@
+# 运行时生成的数据
+inbox/
+results/
+archive/
+attachments/
+progress.json
+logs/
+
+# 环境变量和 MCP 配置（包含敏感凭据）
+.env
+.mcp.json
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
